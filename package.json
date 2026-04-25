@@ -1,0 +1,39 @@
+{
+  "name": "ts-dead-export",
+  "version": "0.1.0",
+  "description": "Static analysis tool to detect unused TypeScript exports across your project. Find dead code before it rots.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "typescript",
+    "dead-code",
+    "unused-exports",
+    "static-analysis",
+    "tree-shaking",
+    "code-quality"
+  ],
+  "author": "AVA-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-dead-export.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.0",
+    "@types/jest": "^29.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
